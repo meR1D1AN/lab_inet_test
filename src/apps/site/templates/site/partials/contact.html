@@ -1,0 +1,32 @@
+<section id="contact" class="section section--alt">
+    <div class="container contact">
+        <div>
+            <h2>Связаться</h2>
+            <p>Оставьте заявку - backend обработает её, выполнит AI-анализ и отправит email-уведомления.</p>
+        </div>
+        <form id="contact-form" class="contact-form" novalidate>
+            <label>
+                Имя
+                <input type="text" name="name" required minlength="2" maxlength="150" placeholder="Алексей">
+            </label>
+            <label>
+                Телефон
+                <input type="tel" name="phone" required placeholder="+7 900 000-00-00">
+            </label>
+            <label>
+                Email
+                <input type="email" name="email" required placeholder="you@example.com">
+            </label>
+            <label>
+                Комментарий
+                <textarea name="comment" required minlength="10" maxlength="5000" rows="5" placeholder="Расскажите о задаче"></textarea>
+            </label>
+            <label class="checkbox">
+                <input type="checkbox" name="consent_accepted" required>
+                <span>Согласен(на) на обработку персональных данных</span>
+            </label>
+            <button class="btn btn--primary" type="submit">Отправить</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+    </div>
+</section>

@@ -1,0 +1,44 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="{{ csrf_token }}">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="{% static 'site/css/style.css' %}">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a class="logo" href="#hero">{{ developer_name }}</a>
+            <nav class="nav">
+                <a href="#about">Обо мне</a>
+                <a href="#skills">Навыки</a>
+                <a href="#projects">Проекты</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        {% include "site/partials/hero.html" %}
+        {% include "site/partials/about.html" %}
+        {% include "site/partials/skills.html" %}
+        {% include "site/partials/projects.html" %}
+        {% include "site/partials/contact.html" %}
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>
+                &copy; {% now "Y" %} {{ developer_name }}.
+                <a href="{{ github_url }}" target="_blank" rel="noreferrer">GitHub</a>.
+                Backend API на Django + django-modern-rest.
+            </p>
+        </div>
+    </footer>
+
+    <script src="{% static 'site/js/contact-form.js' %}"></script>
+</body>
+</html>

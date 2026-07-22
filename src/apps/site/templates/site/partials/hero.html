@@ -1,0 +1,30 @@
+<section id="hero" class="hero section">
+    <div class="container hero__grid">
+        <div>
+            <p class="eyebrow">Backend-разработчик</p>
+            <h1>{{ developer_name }}</h1>
+            <p class="lead">
+                Проектирую надёжные API, интегрирую AI-инструменты и выстраиваю
+                чистую архитектуру для продуктовых команд.
+            </p>
+            <p class="lead">
+                GitHub:
+                <a href="{{ github_url }}" target="_blank" rel="noreferrer">{{ github_url }}</a>
+            </p>
+            <div class="hero__actions">
+                <a class="btn btn--primary" href="#contact">Обсудить проект</a>
+                <a class="btn btn--ghost" href="/docs/swagger/" target="_blank" rel="noreferrer">Swagger API</a>
+                <a class="btn btn--ghost" href="{{ github_url }}" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+        </div>
+        <div class="hero__card">
+            <h3>Фокус</h3>
+            <ul>
+                <li>Django / django-modern-rest</li>
+                <li>PostgreSQL и Docker</li>
+                <li>AI-интеграции с fallback</li>
+                <li>Наблюдаемость и обработка ошибок</li>
+            </ul>
+        </div>
+    </div>
+</section>

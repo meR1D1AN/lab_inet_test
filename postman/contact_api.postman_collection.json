@@ -1,0 +1,58 @@
+{
+  "info": {
+    "name": "Lab Inet Contact API",
+    "description": "Коллекция для тестового backend-проекта",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "POST /api/contact",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Алексей\",\n  \"phone\": \"+7 900 123-45-67\",\n  \"email\": \"client@example.com\",\n  \"comment\": \"Нужен backend для лендинга с AI-интеграцией и Docker.\",\n  \"consent_accepted\": true\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/contact/",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "contact", ""]
+        }
+      }
+    },
+    {
+      "name": "GET /api/health",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/health/",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "health", ""]
+        }
+      }
+    },
+    {
+      "name": "GET /api/metrics",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/metrics/",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "metrics", ""]
+        }
+      }
+    }
+  ]
+}
